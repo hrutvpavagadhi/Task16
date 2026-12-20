@@ -1,26 +1,22 @@
-body{
+#container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #6fb3d8;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
     margin: 0;
 }
-.Search{
-    margin-top: 10px;
-    padding: 10px;
-}
-.main{
-    margin-top: 10vh;
-    display: grid;
-    grid-template-columns: repeat(2,40vw);
-    gap: 10vw;
-    justify-content: center;
-    margin-bottom: 10vh;
-}
-.box{
-    display: flex;
-    
-    align-items: center;
-    font-size: 22px;
-    border: 2px solid rgb(45, 33, 11);
-    border-radius: 1.5cap;
-    background-color: antiquewhite;
-    height: 60vh;
-    
+
+li {
+    margin-bottom: 5px;
 }
