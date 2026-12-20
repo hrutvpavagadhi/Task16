@@ -1,10 +1,10 @@
 let students = [
-    {name: "abc", marks: 80, class: "5th", address: "India"},
-    {name: "def", marks: 90, class: "8th", address: "USA"},
-    {name: "xyz", marks: 70, class: "6th", address: "Mumbai"},
-    {name: "hp", marks: 95, class: "5th", address: "Vapi"},
-    {name: "om", marks: 55, class: "5th", address: "Bangalore"},
-    {name: "og", marks: 99, class: "9th", address: "Chennai"}
+    {name: "Ravi Singh", marks: 80, class: "5th", address: "India"},
+    {name: "Riya", marks: 90, class: "8th", address: "USA"},
+    {name: "Ravi Gupta", marks: 70, class: "6th", address: "Mumbai"},
+    {name: "Harsh", marks: 95, class: "5th", address: "Vapi"},
+    {name: "Om", marks: 55, class: "5th", address: "Bangalore"},
+    {name: "Akshay", marks: 99, class: "9th", address: "Chennai"}
 ];
 
 let search = document.getElementById("find");
